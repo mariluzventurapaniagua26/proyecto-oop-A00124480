@@ -1,0 +1,6 @@
+# Carpetas generadas al compilar (no se suben)
+bin/
+obj/
+.vs/
+.vscode/
+*.user
